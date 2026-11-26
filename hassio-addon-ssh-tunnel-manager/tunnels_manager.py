@@ -27,7 +27,7 @@ from typing import Any, Optional
 OPTIONS_PATH = Path("/data/options.json")
 KEYS_DIR = Path("/data/ssh_keys")
 
-ALLOWED_FORWARD_TYPES = {"local", "dynamic"}
+ALLOWED_FORWARD_TYPES = {"local", "dynamic", "reverse"}
 ALLOWED_AUTH_TYPES = {"password", "key"}
 
 # Регулярка для sshpass: ловим и password, и passphrase prompts.
@@ -297,7 +297,36 @@ class SSHTunnelManager:
             prepared["socks_bind_address"] = self._as_str(
                 tunnel.get("socks_bind_address")
             ).strip()
+            
+        # -------------------------------------------------------------- #
+        #  Reverse forwarding: ssh -R [bind_address:]remote_port:local_host:local_port
+        # -------------------------------------------------------------- #
+        if "reverse" in forward_types:
+            rev_remote_port_raw = tunnel.get("reverse_remote_port")
+            if rev_remote_port_raw is None or rev_remote_port_raw == "":
+                raise ConfigError(
+                    f"[{name}] Для reverse forwarding обязателен reverse_remote_port"
+                )
 
+            rev_local_host = self._as_str(tunnel.get("reverse_local_host"), "127.0.0.1").strip()
+            if not rev_local_host:
+                rev_local_host = "127.0.0.1"
+
+            rev_local_port_raw = tunnel.get("reverse_local_port")
+            if rev_local_port_raw is None or rev_local_port_raw == "":
+                raise ConfigError(
+                    f"[{name}] Для reverse forwarding обязателен reverse_local_port"
+                )
+
+            prepared["reverse_remote_port"] = self._as_int(rev_remote_port_raw, "reverse_remote_port")
+            prepared["reverse_local_host"] = rev_local_host
+            prepared["reverse_local_port"] = self._as_int(rev_local_port_raw, "reverse_local_port")
+            
+            rev_bind = self._as_str(tunnel.get("reverse_bind_address"), "127.0.0.1").strip()
+            if not rev_bind:
+                rev_bind = "127.0.0.1"
+            prepared["reverse_bind_address"] = rev_bind
+            
         return prepared
 
     @staticmethod
@@ -520,7 +549,17 @@ class SSHTunnelManager:
                 "-D",
                 self._socks_spec(prepared),
             ])
-
+            
+        if "reverse" in prepared["forward_types"]:
+            bind = prepared["reverse_bind_address"]
+            remote_port = prepared["reverse_remote_port"]
+            local_host = prepared["reverse_local_host"]
+            local_port = prepared["reverse_local_port"]
+            
+            # Формат: [bind_address:]port:host:hostport
+            spec = f"{bind}:{remote_port}:{local_host}:{local_port}"
+            base.extend(["-R", spec])
+            
         # -------------------------------------------------------------- #
         #  SSH port and destination
         # -------------------------------------------------------------- #
