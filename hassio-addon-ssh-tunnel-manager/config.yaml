@@ -31,9 +31,10 @@ schema:
       private_key: str?
       key_passphrase: password?
 
-      # local = ssh -L
-      # dynamic = ssh -D, SOCKS proxy
-      forward_type: list(local|dynamic)?
+      # local = ssh -L (проброс удаленного порта на локальный)
+      # dynamic = ssh -D (SOCKS proxy)
+      # reverse = ssh -R (обратный проброс локального порта на удаленный)
+      forward_type: list(local|dynamic|reverse)?
 
       # Для local forwarding: ssh -L local_port:remote_host:remote_port
       local_port: int(1,65535)?
@@ -43,6 +44,11 @@ schema:
       # Для dynamic forwarding: ssh -D [bind_address:]socks_port
       socks_port: int(1,65535)?
       socks_bind_address: str?
-
+      # Для reverse forwarding: ssh -R [bind_address:]remote_port:local_host:local_port
+      reverse_remote_port: int(1,65535)?
+      reverse_local_host: str?
+      reverse_local_port: int(1,65535)?
+      reverse_bind_address: str?
+      
       auto_reconnect: bool?
 host_network: true      
