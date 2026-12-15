@@ -1,17 +1,17 @@
-name: "Xray VLESS WS"
-version: "1.0.0"
-slug: "xray-vless-ws"
+name: "Web check"
+version: "2.3.0"
+slug: "web-check"
+description: "All-in-one OSINT tool for analysing any website"
+url: "https://github.com/lissy93/web-check"
+startup: "services"
+boot: "auto"
 arch:
   - aarch64
   - amd64
+  - armhf
+  - armv7
   - i386
-startup: "application"
-boot: "auto"
-options:
-  uuid: ""
-  ws_path: "/clients"
-  listen_port: 10082
-schema:
-  uuid: str
-  ws_path: str
-  listen_port: port
+ports:
+  3000/tcp: 3000
+ports_description:
+  3000/tcp: "Web server port"
