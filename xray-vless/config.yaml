@@ -6,7 +6,6 @@ arch:
   - arm64
 startup: "application"
 boot: "auto"
-host_network: true
 options:
   uuid: ""
   ws_path: "/clients"
