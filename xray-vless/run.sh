@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 CONFIG_PATH=/data/options.json
 echo 'Starting with the following configuration:';
