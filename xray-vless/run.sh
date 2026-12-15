@@ -43,4 +43,4 @@ cat > /etc/xray/conf.d/01_vless.json <<EOF
 }
 EOF
 
-exec /usr/bin/xray run -config /etc/xray/conf.d/01_vless.json
+exec /entrypoint.sh
