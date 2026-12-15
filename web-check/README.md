@@ -62,7 +62,7 @@ http://<IP-АДРЕС-HOME-ASSISTANT>:3000
 
 * Оригинальный проект: [Alicia Sykes (lissy93/web-check)](https://github.com/lissy93/web-check)
 
-[releases-shield]: https://img.shields.io/badge/version-2026.10.30-blue.svg
+[releases-shield]: https://img.shields.io/badge/version-2.3.0-blue.svg
 [releases]: https://github.com/x9132706292/hassos-addons/tree/main/hassio-addon-web-check
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
