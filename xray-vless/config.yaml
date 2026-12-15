@@ -10,8 +10,6 @@ host_network: true
 options:
   uuid: ""
   ws_path: "/clients"
-  listen_port: 10082
 schema:
   uuid: str
   ws_path: str
-  listen_port: port
