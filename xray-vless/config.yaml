@@ -3,7 +3,7 @@ version: "1.0.0"
 slug: "xray-vless-ws"
 description: ""
 url: "https://github.com/x9132706292/hassos-addons/"
-startup: "application"
+startup: "services"
 boot: "auto"
 host_network: true
 options:
