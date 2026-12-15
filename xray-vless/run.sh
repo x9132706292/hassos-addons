@@ -9,7 +9,8 @@ echo $UUID
 echo $WS_PATH
 echo $PORT
 
-cat > /config.json <<EOF
+mkdir -p /etc/xray/conf.d
+cat > /etc/xray/conf.d/01_vless.json <<EOF
 {
   "log": { "loglevel": "warning" },
   "dns": { "servers": ["1.1.1.1", "8.8.8.8"] },
@@ -47,5 +48,5 @@ cat > /config.json <<EOF
 }
 EOF
 
-cat /config.json
+cat /etc/xray/conf.d/01_vless.json
 exec /usr/bin/xray run
