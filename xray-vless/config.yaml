@@ -1,0 +1,17 @@
+name: "Xray VLESS WS"
+version: "1.0.0"
+slug: "xray-vless-ws"
+arch:
+  - amd64
+  - arm64
+startup: "application"
+boot: "auto"
+host_network: true
+options:
+  uuid: ""
+  ws_path: "/clients"
+  listen_port: 8082
+schema:
+  uuid: str
+  ws_path: str
+  listen_port: port
