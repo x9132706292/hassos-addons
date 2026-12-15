@@ -48,4 +48,4 @@ cat > /config.json <<EOF
 EOF
 
 cat /config.json
-exec /usr/bin/xray run -config /config.json
+exec /usr/bin/xray run
