@@ -1,5 +1,6 @@
 # Xray VLESS WS
 
+![XRay-vless Add-on Logo](https://github.com/x9132706292/hassos-addons/blob/main/xray-vless/logo.png?raw=true)
 Аддон для **Home Assistant Operating System (HassOS)**, запускающий входящий прокси-сервер **Xray** по протоколу **VLESS** с транспортом **WebSocket (`ws`)** на базе образа `taoziyoyo2566/xray-docker:latest`.
 
 ## Особенности реализации
