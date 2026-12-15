@@ -1,6 +1,6 @@
 # Teable Community Edition для Home Assistant
 
-[Logo](https://github.com/x9132706292/hassos-addons/blob/main/teable/logo.png?raw=true)
+![Logo](https://github.com/x9132706292/hassos-addons/blob/main/teable/logo.png?raw=true)
 Аддон для запуска **Teable Community Edition** в среде Home Assistant OS / Supervised. 
 
 **Teable** — это современная open-source платформа без кода (No-Code), объединяющая удобство таблиц (аналог Airtable) и мощность реляционных баз данных PostgreSQL. Отлично подходит для ведения баз знаний, учёта оборудования умного дома, автоматизаций через API/вебхуки и управления проектами локально на вашем сервере.
