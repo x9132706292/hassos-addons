@@ -1,7 +1,7 @@
 name: "Xray VLESS WS"
 version: "1.0.0"
 slug: "xray-vless-ws"
-description: ""
+description: "Входящий сервер Xray VLESS (WebSocket) для Home Assistant"
 url: "https://github.com/x9132706292/hassos-addons/"
 arch:
   - amd64
