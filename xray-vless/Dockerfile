@@ -1,4 +1,6 @@
 FROM taoziyoyo2566/xray-docker:latest
-ENV XRAY_CONFIG=/config.json
-COPY --chmod=755 run.sh /run.sh
+USER root
+COPY run.sh /run.sh
+RUN chmod +x /run.sh
+USER 10000
 CMD ["/run.sh"]
