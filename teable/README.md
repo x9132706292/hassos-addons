@@ -4,7 +4,6 @@
 Аддон для запуска **Teable Community Edition** в среде Home Assistant OS / Supervised. 
 
 [![GitHub Release][releases-shield]][releases]
-![Project Stage][project-stage-shield]
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 ![Supports armhf Architecture][armhf-shield]
@@ -94,3 +93,11 @@ PUBLIC_ORIGIN: "http://192.168.1.100:3000"
 * **Первый запуск занимает время:** При первом старте Teable выполняет инициализацию и миграцию таблиц в PostgreSQL (`Running database migration...`). Это может занять от 30 секунд до пары минут в зависимости от производительности вашего устройства.
 * **Встроенный Redis:** Если у вас не установлен отдельный аддон Redis и вы не хотите его ставить, просто переключите параметр `REDIS: false` — аддон автоматически поднимет локальный экземпляр Redis внутри себя и сохранит его данные в `/data/redis-data`.
 * **Порт веб-интерфейса:** По умолчанию приложение доступно на порту `3000` (настраивается в разделе **Сеть** на вкладке конфигурации аддона).
+
+[releases-shield]: https://img.shields.io/badge/version-2026.10.30-blue.svg
+[releases]: https://github.com/x9132706292/hassos-addons/tree/main/teable
+[aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
+[amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
+[armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
+[armv7-shield]: https://img.shields.io/badge/armv7-yes-green.svg
+[i386-shield]: https://img.shields.io/badge/i386-yes-green.svg
