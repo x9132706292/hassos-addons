@@ -1,10 +1,11 @@
-#!/usr/bin/with-contenv bashio
+#!/bin/bash
 
-UUID=$(bashio::config 'uuid')
-WS_PATH=$(bashio::config 'ws_path')
-PORT=$(bashio::config 'listen_port')
+CONFIG_PATH=/data/options.json
+echo 'Starting with the following configuration:';
+jq --raw-output 'keys[] as $k | select(.[$k] != "" and .[$k] != null) | "\t" + ($k | ascii_upcase) + "=\"" + (.[$k]|tostring) + "\""' $CONFIG_PATH;
+eval $(jq --raw-output 'keys[] as $k | select(.[$k] != "" and .[$k] != null) | "export " + ($k | ascii_upcase) + "=\"" + (.[$k]|tostring) + "\""' $CONFIG_PATH);
 
-cat > /config.json <<EOF
+cat > /data/config.json <<EOF
 {
   "log": { "loglevel": "warning" },
   "dns": { "servers": ["1.1.1.1", "8.8.8.8"] },
@@ -42,4 +43,4 @@ cat > /config.json <<EOF
 }
 EOF
 
-exec /usr/bin/xray run -config /config.json
+exec /usr/bin/xray run -config /data/config.json
