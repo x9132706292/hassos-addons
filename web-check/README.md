@@ -3,7 +3,6 @@
 ![Logo](https://github.com/x9132706292/hassos-addons/blob/main/web-check/logo.png?raw=true)
 
 [![GitHub Release][releases-shield]][releases]
-![Project Stage][project-stage-shield]
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 ![Supports armhf Architecture][armhf-shield]
@@ -64,7 +63,6 @@ http://<IP-АДРЕС-HOME-ASSISTANT>:3000
 
 [releases-shield]: https://img.shields.io/badge/version-2.3.0-blue.svg
 [releases]: https://github.com/x9132706292/hassos-addons/tree/main/hassio-addon-web-check
-[project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
