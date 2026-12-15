@@ -1,6 +1,6 @@
 # Home Assistant Add-on: Web check
 
-![Logo](logo.jpg)
+![Logo](https://github.com/x9132706292/hassos-addons/blob/main/web-check/logo.png?raw=true)
 
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
