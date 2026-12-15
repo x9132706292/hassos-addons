@@ -1,6 +1,12 @@
 # SSH Tunnel Manager для Home Assistant
 
 ![SSH Tunnel Manager Logo](https://github.com/x9132706292/hassos-addons/blob/main/ssh-tunnel-manager/logo.png?raw=true)
+[![GitHub Release][releases-shield]][releases]
+![Supports aarch64 Architecture][aarch64-shield]
+![Supports amd64 Architecture][amd64-shield]
+![Supports armhf Architecture][armhf-shield]
+![Supports armv7 Architecture][armv7-shield]
+![Supports i386 Architecture][i386-shield]
 
 Аддон для Home Assistant OS / Supervised, позволяющий удобно настраивать и поддерживать постоянные SSH-туннели прямо из веб-интерфейса. Поддерживает одновременную работу нескольких туннелей, локальный (`-L`), динамический SOCKS5 (`-D`) и обратный (`-R`) проброс портов, а также их комбинации в рамках одного соединения.
 
@@ -180,3 +186,11 @@ tunnels:
 * **Формат ключей:** Используйте только ключи в формате **OpenSSH** (начинаются с `-----BEGIN OPENSSH PRIVATE KEY-----` или `-----BEGIN RSA PRIVATE KEY-----`). Ключи PuTTY (`.ppk`) не поддерживаются — предварительно конвертируйте их через PuTTYgen (`Conversions -> Export OpenSSH key`).
 * **Публичный доступ при `reverse` пробросе:** Если вы указываете `reverse_bind_address: 0.0.0.0`, убедитесь, что в файле `/etc/ssh/sshd_config` на удалённом сервере раскомментирована и включена опция `GatewayPorts yes` (или `clientspecified`), иначе SSH-сервер привяжет порт только к `127.0.0.1`.
 * **Безопасность в логах:** Пароли и парольные фразы автоматически маскируются (`***`) при выводе запускаемых команд в журнал аддона.
+
+[releases-shield]: https://img.shields.io/badge/version-1.1.1-blue.svg
+[releases]: https://github.com/x9132706292/hassos-addons/tree/main/ssh-tunnel-manager
+[aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
+[amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
+[armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
+[armv7-shield]: https://img.shields.io/badge/armv7-yes-green.svg
+[i386-shield]: https://img.shields.io/badge/i386-yes-green.svg
