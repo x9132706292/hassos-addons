@@ -5,7 +5,7 @@ echo 'Starting with the following configuration:';
 jq --raw-output 'keys[] as $k | select(.[$k] != "" and .[$k] != null) | "\t" + ($k | ascii_upcase) + "=\"" + (.[$k]|tostring) + "\""' $CONFIG_PATH;
 eval $(jq --raw-output 'keys[] as $k | select(.[$k] != "" and .[$k] != null) | "export " + ($k | ascii_upcase) + "=\"" + (.[$k]|tostring) + "\""' $CONFIG_PATH);
 
-cat > /data/config.json <<EOF
+cat > /config.json <<EOF
 {
   "log": { "loglevel": "warning" },
   "dns": { "servers": ["1.1.1.1", "8.8.8.8"] },
@@ -43,4 +43,5 @@ cat > /data/config.json <<EOF
 }
 EOF
 
-exec /usr/bin/xray run -config /data/config.json
+cat /config.json
+exec /usr/bin/xray run -config /config.json
