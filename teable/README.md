@@ -3,6 +3,14 @@
 ![Logo](https://github.com/x9132706292/hassos-addons/blob/main/teable/logo.png?raw=true)
 Аддон для запуска **Teable Community Edition** в среде Home Assistant OS / Supervised. 
 
+[![GitHub Release][releases-shield]][releases]
+![Project Stage][project-stage-shield]
+![Supports aarch64 Architecture][aarch64-shield]
+![Supports amd64 Architecture][amd64-shield]
+![Supports armhf Architecture][armhf-shield]
+![Supports armv7 Architecture][armv7-shield]
+![Supports i386 Architecture][i386-shield]
+
 **Teable** — это современная open-source платформа без кода (No-Code), объединяющая удобство таблиц (аналог Airtable) и мощность реляционных баз данных PostgreSQL. Отлично подходит для ведения баз знаний, учёта оборудования умного дома, автоматизаций через API/вебхуки и управления проектами локально на вашем сервере.
 
 ## ✨ Возможности
