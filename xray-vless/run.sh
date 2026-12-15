@@ -4,8 +4,7 @@ UUID=$(bashio::config 'uuid')
 WS_PATH=$(bashio::config 'ws_path')
 PORT=$(bashio::config 'listen_port')
 
-# Генерация config.json в /data (постоянное хранилище)
-cat > /data/config.json <<EOF
+cat > /config.json <<EOF
 {
   "log": { "loglevel": "warning" },
   "dns": { "servers": ["1.1.1.1", "8.8.8.8"] },
@@ -43,4 +42,4 @@ cat > /data/config.json <<EOF
 }
 EOF
 
-exec /usr/bin/xray run -config /data/config.json
+exec /usr/bin/xray run -config /config.json
