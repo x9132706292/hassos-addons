@@ -5,11 +5,6 @@ echo 'Starting with the following configuration:';
 jq --raw-output 'keys[] as $k | select(.[$k] != "" and .[$k] != null) | "\t" + ($k | ascii_upcase) + "=\"" + (.[$k]|tostring) + "\""' $CONFIG_PATH;
 eval $(jq --raw-output 'keys[] as $k | select(.[$k] != "" and .[$k] != null) | "export " + ($k | ascii_upcase) + "=\"" + (.[$k]|tostring) + "\""' $CONFIG_PATH);
 
-echo $UUID
-echo $WS_PATH
-echo $PORT
-
-mkdir -p /etc/xray/conf.d
 cat > /etc/xray/conf.d/01_vless.json <<EOF
 {
   "log": { "loglevel": "warning" },
@@ -17,7 +12,7 @@ cat > /etc/xray/conf.d/01_vless.json <<EOF
   "inbounds": [
     {
       "tag": "vless-ws",
-      "port": $PORT,
+      "port": $LISTEN_PORT,
       "protocol": "vless",
       "settings": {
         "clients": [
@@ -48,5 +43,4 @@ cat > /etc/xray/conf.d/01_vless.json <<EOF
 }
 EOF
 
-cat /etc/xray/conf.d/01_vless.json
-exec /entrypoint.sh
+exec /usr/bin/xray run -config /etc/xray/conf.d/01_vless.json
