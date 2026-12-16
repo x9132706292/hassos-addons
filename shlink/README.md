@@ -9,7 +9,7 @@
 
 **Shlink** — это мощный self-hosted сервис для сокращения ссылок, позволяющий полностью контролировать ваши короткие URL под собственными доменами и собирать детальную статистику переходов.
 
-![Shlink Logo](logo.png)
+![Shlink Logo](https://github.com/x9132706292/hassos-addons/raw/main/shlink/logo.png)
 
 ---
 
