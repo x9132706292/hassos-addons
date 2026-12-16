@@ -1,5 +1,6 @@
 # Home Assistant Add-on: Slash
 
+[![GitHub Release][releases-shield]][releases]
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 ![Supports armhf Architecture][armhf-shield]
@@ -70,6 +71,8 @@ SLASH_DSN: ""
 - Оригинальный проект Slash: [yourselfhosted/slash](https://github.com/yourselfhosted/slash)
 - Сообщить об ошибке в работе самого аддона можно в разделе [Issues данного репозитория](https://github.com/x9132706292/hassos-addons/issues).
 
+[releases-shield]: https://img.shields.io/badge/version-1.0.0-blue.svg
+[releases]: https://github.com/x9132706292/hassos-addons/tree/main/slash
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
