@@ -1,5 +1,5 @@
 name: SparkyFitness Server
-version: "1.0.0"
+version: "v1.13.2"
 slug: sparkyfitness_server
 description: Backend API for SparkyFitness
 arch:
