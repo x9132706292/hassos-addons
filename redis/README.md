@@ -7,9 +7,9 @@
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
 
-![Redis Logo](https://github.com/x9132706292/hassos-addons/raw/main/redis/logo.png)
-
 Высокопроизводительное хранилище структур данных в оперативной памяти (in-memory), используемое в качестве базы данных, кэша и брокера сообщений для Home Assistant.
+
+![Redis Logo](https://github.com/x9132706292/hassos-addons/raw/main/redis/logo.png)
 
 ---
 
