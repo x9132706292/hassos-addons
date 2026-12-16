@@ -75,11 +75,10 @@ password: "your_strong_password_here"
 * Без пароля: `redis://homeassistant.local:6379`
 * С паролем: `redis://:your_strong_password_here@homeassistant.local:6379`
 
----
 
-## Поддержка и обратная связь
+## Благодарности
 
-Если вы столкнулись с ошибками или у вас есть предложения по улучшению, пожалуйста, создайте [Issue](https://github.com/x9132706292/hassos-addons/issues) в этом репозитории.
+* Оригинальный проект: [redis](https://github.com/redis/redis)
 
 [releases-shield]: https://img.shields.io/badge/version-7.2.4-blue.svg
 [releases]: https://github.com/x9132706292/hassos-addons/tree/main/redis
