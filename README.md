@@ -57,9 +57,9 @@
 * Создайте обращение в разделе [Issues](https://github.com/x9132706292/hassos-addons/issues).
 * При описании проблемы приложите журнал работы аддона (**Log**) и укажите вашу аппаратную платформу и архитектуру.
 
-[releases-shield]: https://img.shields.io/github/release/x9132706292/hassos-addons.svg
-[releases]: https://github.com/x9132706292/hassos-addons/releases
-[license-shield]: https://img.shields.io/github/license/x9132706292/hassos-addons.svg
+[releases-shield]: https://img.shields.io/badge/version-2026-blue.svg
+[releases]: https://github.com/x9132706292/hassos-addons/
+[license-shield]: https://img.shields.io/badge/License-MIT-yellow.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [add-repo-shield]: https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg
 [add-repo]: https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fx9132706292%2Fhassos-addons
