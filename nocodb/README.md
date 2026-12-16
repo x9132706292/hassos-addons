@@ -80,6 +80,10 @@ NC_PUBLIC_URL: "http://127.0.0.1:8080"
 При первом входе вам будет предложено создать учетную запись администратора (Email и пароль).
 
 
+## Благодарности
+
+* Оригинальный проект: [nocodb](https://github.com/nocodb/nocodb)
+
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
