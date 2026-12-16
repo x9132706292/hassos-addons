@@ -94,6 +94,11 @@ PUBLIC_ORIGIN: "http://192.168.1.100:3000"
 * **Встроенный Redis:** Если у вас не установлен отдельный аддон Redis и вы не хотите его ставить, просто переключите параметр `REDIS: false` — аддон автоматически поднимет локальный экземпляр Redis внутри себя и сохранит его данные в `/data/redis-data`.
 * **Порт веб-интерфейса:** По умолчанию приложение доступно на порту `3000` (настраивается в разделе **Сеть** на вкладке конфигурации аддона).
 
+
+## Благодарности
+
+* Оригинальный проект: [teableio/teable](https://github.com/teableio/teable)
+
 [releases-shield]: https://img.shields.io/badge/version-2026.10.30-blue.svg
 [releases]: https://github.com/x9132706292/hassos-addons/tree/main/teable
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
