@@ -7,9 +7,9 @@
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
 
-![OnlyOffice Logo](https://github.com/x9132706292/hassos-addons/raw/main/onlyoffice/logo.png)
-
 Дополнение для Home Assistant OS и Supervised, которое разворачивает **OnlyOffice Document Server** — мощный офисный пакет для совместного просмотра и редактирования текстовых документов, электронных таблиц и презентаций.
+
+![OnlyOffice Logo](https://github.com/x9132706292/hassos-addons/raw/main/onlyoffice/logo.png)
 
 > **Обратите внимание:** OnlyOffice Document Server — это бэкенд-сервис (сервер документов). Для полноценной работы и хранения файлов его рекомендуется интегрировать с облачными хранилищами (например, Nextcloud, OwnCloud) или другими системами управления файлами.
 
