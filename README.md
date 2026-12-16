@@ -1,6 +1,6 @@
 # Репозиторий дополнений (Add-ons) для Home Assistant
 
-[![GitHub Release][releases]
+[![GitHub Release][releases-shield]][releases]
 [![License][license-shield]](LICENSE)
 ![Project Maintenance][maintenance-shield]
 
@@ -57,7 +57,8 @@
 * Создайте обращение в разделе [Issues](https://github.com/x9132706292/hassos-addons/issues).
 * При описании проблемы приложите журнал работы аддона (**Log**) и укажите вашу аппаратную платформу и архитектуру.
 
-[releases]: https://github.com/x9132706292/hassos-addons/
+[releases-shield]: https://img.shields.io/github/release/x9132706292/hassos-addons.svg
+[releases]: https://github.com/x9132706292/hassos-addons/releases
 [license-shield]: https://img.shields.io/github/license/x9132706292/hassos-addons.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [add-repo-shield]: https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg
