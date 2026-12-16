@@ -7,9 +7,9 @@
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
 
-![NocoDB Logo](https://github.com/x9132706292/hassos-addons/raw/main/nocodb/logo.png)
-
 **NocoDB** — это платформа с открытым исходным кодом, которая превращает любую реляционную базу данных (PostgreSQL, MySQL, SQL Server и др.) в умную электронную таблицу (аналог Airtable). Этот аддон позволяет развернуть NocoDB непосредственно внутри вашей системы Home Assistant.
+
+![NocoDB Logo](https://github.com/x9132706292/hassos-addons/raw/main/nocodb/logo.png)
 
 ## 📋 Оглавление
 
