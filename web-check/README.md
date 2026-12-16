@@ -6,10 +6,10 @@
 ![Supports armhf Architecture][armhf-shield]
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
-![Logo](https://github.com/x9132706292/hassos-addons/blob/main/web-check/logo.png?raw=true)
-
 
 Универсальный OSINT-инструмент для комплексного анализа любых веб-сайтов на базе проекта [lissy93/web-check](https://github.com/lissy93/web-check), упакованный в виде дополнения для Home Assistant OS и Supervised.
+
+![Logo](https://github.com/x9132706292/hassos-addons/blob/main/web-check/logo.png?raw=true)
 
 ## О дополнении
 
