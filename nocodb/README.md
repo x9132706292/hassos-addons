@@ -90,4 +90,4 @@ NC_PUBLIC_URL: "http://127.0.0.1:8080"
 [armv7-shield]: https://img.shields.io/badge/armv7-yes-green.svg
 [i386-shield]: https://img.shields.io/badge/i386-yes-green.svg
 [releases-shield]: https://img.shields.io/badge/version-2026.10.0-blue.svg
-[releases]: https://github.com/x9132706292/hassos-addons/releases
+[releases]: https://github.com/x9132706292/hassos-addons/tree/main/nocodb
