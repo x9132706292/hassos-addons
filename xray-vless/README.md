@@ -6,9 +6,10 @@
 ![Supports armhf Architecture][armhf-shield]
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
-![XRay-vless Add-on Logo](https://github.com/x9132706292/hassos-addons/blob/main/xray-vless/logo.png?raw=true)
+
 Аддон для **Home Assistant Operating System (HassOS)**, запускающий входящий прокси-сервер **Xray** по протоколу **VLESS** с транспортом **WebSocket (`ws`)** на базе образа `taoziyoyo2566/xray-docker:latest`.
 
+![XRay-vless Add-on Logo](https://github.com/x9132706292/hassos-addons/blob/main/xray-vless/logo.png?raw=true)
 
 ## Особенности реализации
 
