@@ -9,7 +9,7 @@
 
 Веб-интерфейс для распознавания текста (OCR), вычитки результатов и создания полностью оцифрованных документов прямо внутри вашей экосистемы Home Assistant.
 
-![Scribe OCR Logo](logo.png)
+![Scribe OCR Logo](https://github.com/x9132706292/hassos-addons/raw/main/scribeOCR/logo.png)
 
 ## О проекте
 
