@@ -6,10 +6,10 @@
 ![Supports armhf Architecture][armhf-shield]
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
-![SSH Tunnel Manager Logo](https://github.com/x9132706292/hassos-addons/blob/main/ssh-tunnel-manager/logo.png?raw=true)
-
 
 Аддон для Home Assistant OS / Supervised, позволяющий удобно настраивать и поддерживать постоянные SSH-туннели прямо из веб-интерфейса. Поддерживает одновременную работу нескольких туннелей, локальный (`-L`), динамический SOCKS5 (`-D`) и обратный (`-R`) проброс портов, а также их комбинации в рамках одного соединения.
+
+![SSH Tunnel Manager Logo](https://github.com/x9132706292/hassos-addons/blob/main/ssh-tunnel-manager/logo.png?raw=true)
 
 ---
 
