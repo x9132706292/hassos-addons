@@ -7,13 +7,11 @@
 ![Supports armv7 Architecture][armv7-shield]
 ![Supports i386 Architecture][i386-shield]
 
-![Networking Toolbox Logo](https://github.com/x9132706292/hassos-addons/raw/main/networking-toolbox/logo.png)
-
 **Networking Toolbox** — это универсальный набор из более чем 100 сетевых утилит и инструментов для системных администраторов и сетевых инженеров, работающий локально прямо внутри вашего Home Assistant.
 
 Аддон основан на оригинальном проекте с открытым исходным кодом: [Lissy93/networking-toolbox](https://github.com/Lissy93/networking-toolbox).
 
-![Networking Toolbox Logo](logo.jpg)
+![Networking Toolbox Logo](https://github.com/x9132706292/hassos-addons/raw/main/networking-toolbox/logo.png)
 
 ---
 
