@@ -1,0 +1,34 @@
+name: SparkyFitness Server
+version: "1.0.0"
+slug: sparkyfitness_server
+description: Backend API for SparkyFitness
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+init: false
+host_network: false
+options:
+  db_host: "77b2833f-timescaledb"
+  db_port: 5432
+  db_name: "sparkyfitness_db"
+  db_user: "sparky"
+  db_password: ""
+  app_db_user: "sparky_app"
+  app_db_password: ""
+  frontend_url: "http://homeassistant.local:3004"
+  api_encryption_key: ""
+  better_auth_secret: ""
+schema:
+  db_host: str
+  db_port: port
+  db_name: str
+  db_user: str
+  db_password: password
+  app_db_user: str
+  app_db_password: password
+  frontend_url: str
+  api_encryption_key: str
+  better_auth_secret: password
+image: "codewithcj/sparkyfitness_server"
