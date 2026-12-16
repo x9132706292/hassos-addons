@@ -1,6 +1,13 @@
 # OnlyOffice Document Server для Home Assistant
 
-![OnlyOffice Logo](logo.png)
+[![GitHub Release][releases-shield]][releases]
+![Supports aarch64 Architecture][aarch64-shield]
+![Supports amd64 Architecture][amd64-shield]
+![Supports armhf Architecture][armhf-shield]
+![Supports armv7 Architecture][armv7-shield]
+![Supports i386 Architecture][i386-shield]
+
+![OnlyOffice Logo](https://github.com/x9132706292/hassos-addons/raw/main/onlyoffice/logo.png)
 
 Дополнение для Home Assistant OS и Supervised, которое разворачивает **OnlyOffice Document Server** — мощный офисный пакет для совместного просмотра и редактирования текстовых документов, электронных таблиц и презентаций.
 
@@ -102,3 +109,11 @@ OnlyOffice Document Server является ресурсоемким прило�
 
 * **Ошибка при запуске или долгая загрузка:** Первый запуск занимает от 1 до 3 минут, так как внутри контейнера инициализируются PostgreSQL, RabbitMQ и Nginx. Проверьте вкладку **Журнал (Log)**.
 * **Проблемы с Mixed Content (HTTP/HTTPS):** Если ваш Nextcloud или Home Assistant работает по HTTPS, а OnlyOffice открывается по HTTP (`8080`), браузер заблокирует подключение. Настройте обратный прокси (например, *Nginx Proxy Manager*) с SSL-сертификатом для порта `8080`.
+
+[releases-shield]: https://img.shields.io/badge/version-1.0.0-blue.svg
+[releases]: https://github.com/x9132706292/hassos-addons/tree/main/onlyoffice
+[aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
+[amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
+[armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
+[armv7-shield]: https://img.shields.io/badge/armv7-yes-green.svg
+[i386-shield]: https://img.shields.io/badge/i386-yes-green.svg
