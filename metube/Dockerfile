@@ -1,7 +1,7 @@
 # Используем официальный образ MeTube как базовый
 # Важно: нужно адаптировать под требования Home Assistant
 
-FROM ghcr.io/alexta69/metube:2026.08.28
+FROM ghcr.io/alexta69/metube:2026.12.24
 
 # Метки для Home Assistant Supervisor
 LABEL \
